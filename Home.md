@@ -11,3 +11,9 @@ Its purpose is to simplify data insertion for researchers.
 [User Manual](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual)
 
 [Developer Manual](https://github.com/NINAnor/NOFAInsert/wiki/Developer-Manual)
+
+## Authors
+
+* Ondřej Svoboda
+
+[Norwegian Institute for Nature Research](http://www.nina.no/english/Home)
