@@ -31,3 +31,10 @@ You can start NOFAInsert plugin by clicking on its icon or by selecting
 `Plugins` `-->` `NOFAInsert` `-->` `NOFAInsert`.
 
 [[images/installation-plugins_toolbar_icon.png]]
+
+## Setting Up Connection
+
+Before inserting data into NOFA database you need to set up database connection
+paramaters.
+
+**TODO** add screenshot
