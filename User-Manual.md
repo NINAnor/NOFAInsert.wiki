@@ -38,3 +38,34 @@ Before inserting data into NOFA database you need to set up database connection
 paramaters.
 
 **TODO** add screenshot
+
+## Graphical User Interface
+
+Graphical user interface of the main window contains two tabs - `Main`
+and `History`.
+
+[[images/gui-main_gui.png]]
+
+**element 1**
+    Tabs switcher.
+**element 2**
+    Name of a database the plugin is connected to.
+
+## Main Tab
+
+### Graphical User Interface
+
+[[images/main_tab-gui.png]]
+
+**element 1**
+    Metadata tool box.
+**element 2**
+    Occurrence table.
+**element 3**
+    Taxonomic coverage tree.
+**element 4**
+    Occurrence widgets.
+**element 5**
+    Reset button.
+**element 6**
+    Insert button.
