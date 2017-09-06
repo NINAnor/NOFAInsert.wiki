@@ -57,15 +57,9 @@ and `History`.
 
 [[images/main_tab-gui.png]]
 
-**element 1**
-    Metadata tool box.
-**element 2**
-    Occurrence table.
-**element 3**
-    Taxonomic coverage tree.
-**element 4**
-    Occurrence widgets.
-**element 5**
-    Reset button.
-**element 6**
-    Insert button.
+* **element 1:** Metadata tool box.
+* **element 2:** Occurrence table.
+* **element 3:** Taxonomic coverage tree.
+* **element 4:** Occurrence widget.
+* **element 5:** Reset button.
+* **element 6:** Insert button.
