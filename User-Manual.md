@@ -46,10 +46,8 @@ and `History`.
 
 [[images/gui-main_gui.png]]
 
-**element 1**
-    Tabs switcher.
-**element 2**
-    Name of a database the plugin is connected to.
+* **element 1:** Tabs switcher.
+* **element 2:** Name of a database the plugin is connected to.
 
 ## Main Tab
 
@@ -57,9 +55,34 @@ and `History`.
 
 [[images/main_tab-gui.png]]
 
-* **element 1:** Metadata tool box.
+* **element 1:**
+[Metadata tool box]
+(https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#metadata-tool-box).
 * **element 2:** Occurrence table.
 * **element 3:** Taxonomic coverage tree.
 * **element 4:** Occurrence widget.
 * **element 5:** Reset button.
 * **element 6:** Insert button.
+
+### Metadata tool box
+
+Metadata tool box consists of several sections:
+* [Location](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#location)
+* [Event](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#event)
+* [Dataset](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#dataset)
+* [Project](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#project)
+* [Reference](https://github.com/NINAnor/NOFAInsert/wiki/User-Manual#reference)
+
+#### Location
+
+##### Graphical User Interface
+
+
+
+#### Event
+
+#### Dataset
+
+#### Project
+
+#### Reference
