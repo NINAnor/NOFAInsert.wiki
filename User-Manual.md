@@ -7,7 +7,7 @@ repository.
 
 First open `Plugins` `-->` `Manage and Install Plugins...`.
 
-[[images/installation-open_plugin_manager.png]]
+![test](/images/installation-open_plugin_manager.png)
 
 In `Settings` tab activate option `Show also experimental plugins`.
 
